@@ -16,8 +16,12 @@ Nevertheless the authors found the presented approach very helpful and we are co
 
 > 하지만, 글쓴이는 제공되는 접근법이 매우 도움이 되고 이 발표물이 듣는 이들을 찾을 것이라 자신합니다.
 
-Machine learning is concerned with the development of algorithms that automatically improve by practice. Ideally, the more the learning algorithm is run,
-the better the algorithm becomes. It is the task of the learning algorithm to
+Machine learning is concerned with the development of algorithms that automatically improve by practice. Ideally, the more the learning algorithm is run, the better the algorithm becomes. 
+
+> 머신 러닝은 실용적으로 발전된 알고리즘들의 개발과 함께 자연스럽게 고려됐습니다.
+> 이상적으로, 학습 알고리즘이 돌아갈수록 더 나은 알고리즘이 되었습니다.
+
+It is the task of the learning algorithm to
 create a classifier function from the training data presented. The performance
 of this built classifier is then measured by applying it to previously unseen data.
 Artificial Neural Networks (ANN) are inspired by biological learning systems and loosely model their basic functions. Biological learning systems are
@@ -58,3 +62,4 @@ detail.
 supplementary material : 보조 자료
 notation : 표기법
 derivations : 파생물(?)
+Ideally : 이상적으로
