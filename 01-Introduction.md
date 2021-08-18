@@ -19,11 +19,13 @@ Nevertheless the authors found the presented approach very helpful and we are co
 Machine learning is concerned with the development of algorithms that automatically improve by practice. Ideally, the more the learning algorithm is run, the better the algorithm becomes. 
 
 > 머신 러닝은 실용적으로 발전된 알고리즘들의 개발과 함께 자연스럽게 고려됐습니다.
-> 이상적으로, 학습 알고리즘이 돌아갈수록 더 나은 알고리즘이 되었습니다.
+> 이상적으로, 학습 알고리즘이 실행될수록 더 나은 알고리즘이 되었습니다.
 
-It is the task of the learning algorithm to
-create a classifier function from the training data presented. The performance
-of this built classifier is then measured by applying it to previously unseen data.
+It is the task of the learning algorithm to create a classifier function from the training data presented. 
+
+> 이것은 주어진 학습 데이터로부터 분류 함수를 만들기 위한 학습 알고리즘 테스크입니다.
+
+The performance of this built classifier is then measured by applying it to previously unseen data.
 Artificial Neural Networks (ANN) are inspired by biological learning systems and loosely model their basic functions. Biological learning systems are
 1
 arXiv:1909.09586v1 [cs.NE] 12 Sep 2019
