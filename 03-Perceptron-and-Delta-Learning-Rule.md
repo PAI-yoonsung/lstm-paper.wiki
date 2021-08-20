@@ -10,10 +10,22 @@ Based on the connectivity between the threshold units and element parameters, th
 
 > 임계 유닛들과 속성 파라미터들 사이의 연결을 기반으로, 네트워크의 복잡한 전역 행동들을 모델링할 수 있습니다.
 
-3.1 The Perceptron
-The most basic type of artificial neuron is called a perceptron. Perceptrons
-consist of a number of external input links, a threshold, and a single external
-output link. Additionally, perceptrons have an internal input, b, called bias. The
+3.1 The Perceptron  
+
+The most basic type of artificial neuron is called a perceptron. 
+
+> 퍼셉트론은 가장 기본적인 타입의 인공 뉴런입니다.
+
+Perceptrons consist of a number of external input links, a threshold, and a single external
+output link. 
+
+> 퍼셉트론은 일정 수의 외부 입력 링크들과 임계점, 단일 외부 출력 링크로 구성됩니다.
+
+Additionally, perceptrons have an internal input, b, called bias. 
+
+> 추가적으로, 퍼셉트론은 b, 바이어스(편향)라고 불리우는 내부 입력도 갖고 있습니다.
+
+The
 perceptron takes a vector of real-valued input values, all of which are weighted
 by a multiplier. In a previous perceptron training phase, the perceptron learns
 these weights on the basis of training data. It sums all weighted input values
