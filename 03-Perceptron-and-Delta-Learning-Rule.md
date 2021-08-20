@@ -6,9 +6,10 @@ Each unit takes a number of real-valued inputs and produces a single real-valued
 
 > 각 유닛은 일정 수의 실수 입력값을 받고 단일 실수 출력값을 만듭니다.
 
-Based on the connectivity
-between the threshold units and element parameters, these networks can model
-complex global behaviour.
+Based on the connectivity between the threshold units and element parameters, these networks can model complex global behaviour.
+
+> 임계 유닛들과 속성 파라미터들 사이의 연결을 기반으로, 네트워크의 복잡한 전역 행동들을 모델링할 수 있습니다.
+
 3.1 The Perceptron
 The most basic type of artificial neuron is called a perceptron. Perceptrons
 consist of a number of external input links, a threshold, and a single external
