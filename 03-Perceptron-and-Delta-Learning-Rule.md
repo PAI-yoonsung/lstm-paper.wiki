@@ -1,6 +1,12 @@
-Artificial Neural Networks consist of a densely interconnected group of simple
-neuron-like threshold switching units. Each unit takes a number of real-valued
-inputs and produces a single real-valued output. Based on the connectivity
+Artificial Neural Networks consist of a densely interconnected group of simple neuron-like threshold switching units. 
+
+> 인공 신경망은 빽빽하게 서로 연결된 뉴런과도 같은 임계점 스위칭 유닛들의 그룹으로 구성됩니다.
+
+Each unit takes a number of real-valued inputs and produces a single real-valued output. 
+
+> 각 유닛은 일정 수의 실수 입력값을 받고 단일 실수 출력값을 만듭니다.
+
+Based on the connectivity
 between the threshold units and element parameters, these networks can model
 complex global behaviour.
 3.1 The Perceptron
