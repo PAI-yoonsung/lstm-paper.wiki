@@ -227,32 +227,52 @@ algorithm, which we will discuss later in this section.
 
 ### 3.4 The Sigmoid Threshold Unit
 
-The sigmoid threshold unit is a different kind of artificial neuron, very similar
-to the perceptron, but uses a sigmoid function to calculate the output. The
-output y is computed by the formula
-y =
-1
-(1 − e−l×s)
-,
-with
-s =
-Xn
-i=1
-Wixi + b,
+<img src = https://imgur.com/QQfVUMn.png>
+
+> 시그모이드 임계 유닛은 또 다른 종류의 인공 뉴런입니다. 퍼셉트론과 아주 유사하지만, 출력값 계산에 시그모이드 함수를 사용합니다. 출력 y는 위의 공식들에 의해 계산됩니다.
+
 where b is the bias and l is a positive constant that determines the steepness
-of the sigmoid function. The major effect on the perceptron is that the output
-6
-of the sigmoid threshold unit now has more than two possible values; now, the
-output is “squashed” by a continuous function that ranges between 0 and 1.
-Accordingly, the function 1
-(1−e−l×s)
-is called the ‘squashing’ function, because it
-maps a very large input domain onto a small range of outputs. For a low total
-input value, the output of the sigmoid function is close to zero, whereas it is close
-to one for a high total input value. The slope of the sigmoid function is adjusted
-by the threshold value. The advantage of neural networks using sigmoid units
-is that they are capable of representing non-linear functions. Cascaded linear
-units, like the perceptron, are limited to representing linear functions. A sigmoid
-threshold unit is sketched in Figure 3.
-Figure 3: The sigmoid threshold unit is capable of representing non-linear functions. Its output is a continuous function of its input, which ranges between 0
-and 1
+of the sigmoid function. 
+
+> b 는 bias(편향) 이고, l 은 시그모이드 함수의 경사각을 결정하는 양의 상수입니다.
+
+The major effect on the perceptron is that the output of the sigmoid threshold unit now has more than two possible values; 
+
+> 퍼셉트론의 주요 효과는, 시그모이드 임계 유닛의 출력이 두 개의 양의 값들 외의 다른 값들도 가진다는 것입니다.
+
+now, the output is “squashed” by a continuous function that ranges between 0 and 1.
+
+> 이제부터는, 출력값이 0~1 사이의 범위를 갖는 연속적인 함수에 의해 짓눌리게(?) 됩니다.
+
+Accordingly, the function 1 / (1−e^(−l×s)) is called the ‘squashing’ function, because it
+maps a very large input domain onto a small range of outputs. 
+
+> 시그모이드 함수는 `스쿼싱 함수` 라고 불리우는데, 이는 해당 함수가 매우 거대한 입력 도메인을 아주 작은 범위의 출력들로 매핑하기 때문이다.
+
+For a low total input value, the output of the sigmoid function is close to zero, whereas it is close to one for a high total input value. 
+
+> 입력 값의 총합이 낮은 경우는 시그모이드 함수의 출력은 0에 근접하게 되고, 반대로 입력 값의 총합이 높은 경우는 1에 근접하게 됩니다.
+
+The slope of the sigmoid function is adjusted by the threshold value. 
+
+> 시그모이드 함수의 기울기는 임계값에 의해 적용됩니다.
+
+The advantage of neural networks using sigmoid units is that they are capable of representing non-linear functions. 
+
+> 시그모이드 유닛을 사용하는 신경망의 장점은 비선형 함수를 표현할 수 있다는 것입니다.
+
+Cascaded linear units, like the perceptron, are limited to representing linear functions. 
+A sigmoid threshold unit is sketched in Figure 3.
+> 퍼셉트론같은 계단식 선형 유닛들은 선형 함수들만 표현할 수 있습니다. 시그모이드 임계 유닛은 Figure 3 에 나와있습니다.
+
+<img src = https://imgur.com/Fa4ZUmW.png>
+
+Figure 3: The sigmoid threshold unit is capable of representing non-linear functions. Its output is a continuous function of its input, which ranges between 0 and 1.
+
+> Figure 3: 시그모이드 임계 유닛은 비선형 함수도 표현할 수 있습니다. 해당 유닛의 출력은 입력의 연속적인 함수이며 0~1 사이의 범위를 갖습니다.
+
+dictionary
+
+squashed : 짓누른?
+cascaded : 계단식, 폭포수 형의
+represent : 표현하다
