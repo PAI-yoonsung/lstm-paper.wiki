@@ -13,7 +13,7 @@ Neurons that are not directly connected to the environment, but which are connec
 
 Feed-forward neural networks are loop-free and fully connected. 
 
-> Feed-forward neural networks 반복이 없고, 완전히 연결됩니다.
+> Feed-forward neural networks 는 반복이 없고, 완전히 연결됩니다.
 
 This means that each neuron provides an input to each neuron in the following layer, and
 that none of the weights give an input to a neuron in a previous layer.
