@@ -114,20 +114,32 @@ Then, error backpropagation applies all training samples to the neural network a
 
 The set of units of the network is N , I t H t O, where t is disjoint union, and I, H, O are the sets of input, hidden and output units, respectively.
 
-> 신경망 유닛들의 집합은 위의 공식과 같고, 
+> 신경망 유닛들의 집합은 위의 공식과 같고, U 는 서로소 합집함 I, H, O 는 입력, 히든, 출력 유닛들의 집합입니다.
 
-We denote input units by i, hidden units by h and output units by o. For
-convenience, we define the set of non-input units U , H t O. For a non-input
-unit u ∈ U, the input to u is denoted by xu, its state by su, its bias by bu and
-its output by yu. Given units u, v ∈ U, the weight that connects u with v is
-denoted by Wuv.
-To model the external input that the neural network receives, we use the
-external input vector x = hx1, . . . , xni. For each component of the external
-input vector we find a corresponding input unit that models it, so the output
-of the i
-th input unit should be equal i
-th component of the input to the network
-(i.e., xi), and consequently |I| = n.
+We denote input units by i, hidden units by h and output units by o. 
+
+> 또한, 우리는 입력 유닛을 i, 히든 유닛은 h, 출력 유닛은 o 라고 칭합니다.
+
+For convenience, we define the set of non-input units U , H t O. 
+
+> 편의를 위해ㅡ 우리는 non-입력 유닛 집합을 다음과 같이 정의할 수 있습니다
+
+For a non-input unit u ∈ U, the input to u is denoted by xu, its state by su, its bias by bu and its output by yu. 
+
+> non-입력 유닛 u ∈ U 에 대하여, u에 대한 입력값은 x_u 로 표현되고, 그것의 상태는 s_u 로 표현되며, 편향은 b_u 로 나타내지고, 출력은 y_u 라 칭합니다.
+
+Given units u, v ∈ U, the weight that connects u with v is denoted by Wuv.
+
+> 주어진 유닛들 u, v ∈ U 에 대하여, u 와 v 를 연결하는 가중치는 W_uv 로 표현됩니다.
+
+To model the external input that the neural network receives, we use the external input vector x = <x1, . . . , xn>. 
+
+> 신경망이 받아들이는 외부 입력을 모델링하기 위해, 우리는 외부 입력 벡터 x = <x1, . . . , xn> 를 사용합니다.
+
+For each component of the external input vector we find a corresponding input unit that models it, so the output of the i_th input unit should be equal i_th component of the input to the network (i.e., xi), and consequently |I| = n.
+
+> 각 외부 입력 벡터의 구성요소를 모델링하기 위해 우리가 발견한 상호 작용하는 입력 유닛은, 
+
 For the non-input unit u ∈ U, the output of u, written yu, is defined using
 the sigmoid activation function by
 yu =
