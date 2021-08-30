@@ -79,19 +79,43 @@ Any function can be closely approximated by these networks, given enough hidden 
 
 > 충분한 수의 히든 유닛들이 주어진다면, 이 네트워크를 통해 어떠한 함수든 비슷하게 근사하는 것이 가능합니다.
 
+<img src = "https://imgur.com/ldQrivD.png">
+
 Figure 4: A multilayer feed-forward neural network with one input layer, two
 hidden layers, and an output layer. Using neurons with sigmoid threshold functions, these neural networks are able to express non-linear decision surfaces.
-The most common neural network learning technique is the error backpropagation algorithm. It uses gradient descent to learn the weights in multilayer
-networks. It works in small iterative steps, starting backwards from the output
-layer towards the input layer. A requirement is that the activation function of
-the neuron is differentiable.
-8
-Usually, the weights of a feed-forward neural network are initialised to small,
-normalised random numbers using bias values. Then, error backpropagation
-applies all training samples to the neural network and computes the input and
-output of each unit for all (hidden and) output layers.
-The set of units of the network is N , I t H t O, where t is disjoint
-union, and I, H, O are the sets of input, hidden and output units, respectively.
+
+> Figure 4: 한 개의 인풋 레이어, 두 개의 히든 레이어, 한 개의 출력 레이어를 갖는 멀티 레이어 순전파 신경망으로, 뉴런들은 시그모이드 임계 함수를 사용하고 있기 때문에 이 뉴럴 신경망들은 비선형 결정 표면을 표현할 수 있습니다.
+
+The most common neural network learning technique is the error backpropagation algorithm. 
+
+> 가장 흔한 신경망 학습 기술은 에러 역전파 알고리즘입니다.
+
+It uses gradient descent to learn the weights in multilayer networks. 
+
+> 해당 기술은 멀티 레이어 신경망의 가중치를 학습하기 위하여 그레디언트 디센트 방식을 사용합니다.
+
+It works in small iterative steps, starting backwards from the output layer towards the input layer. 
+
+> 해당 기술은 출력 레이어부터 시작하여 입력 레이어를 향해 나아가는 적은 반복 횟수동안 작동합니다.
+
+A requirement is that the activation function of the neuron is differentiable.
+
+> 역전파 알고리즘이 적용되기 위해선, 뉴런의 활성화함수가 미분이 가능해야 합니다.
+
+Usually, the weights of a feed-forward neural network are initialised to small, normalised random numbers using bias values. 
+
+> 일반적으로, 순전파 신경망의 가중치들은 작고, 정규화가 적용된 무작위의 숫자들로 초기화 됩니다.
+
+Then, error backpropagation applies all training samples to the neural network and computes the input and output of each unit for all (hidden and) output layers.
+
+> 그 다음, 에러 역전파가 모든 훈련 샘플들에 적용되고, 모든 출력 레이어(히든, 출력)의 각 유닛의 입력값과 출력값을 계산합니다.
+
+<img src = "https://imgur.com/3yXyCab.png">
+
+The set of units of the network is N , I t H t O, where t is disjoint union, and I, H, O are the sets of input, hidden and output units, respectively.
+
+> 신경망 유닛들의 집합은 위의 공식과 같고, 
+
 We denote input units by i, hidden units by h and output units by o. For
 convenience, we define the set of non-input units U , H t O. For a non-input
 unit u ∈ U, the input to u is denoted by xu, its state by su, its bias by bu and
@@ -254,3 +278,5 @@ an acceptable range, or some other terminating condition is reached
 dictionary
 
 organised : 조직화되다
+iterative : 반복적인
+differentiable : 미분 가능한
