@@ -186,7 +186,8 @@ It calculates the error e_o for each output neuron using some error function to 
 
 <img src = "https://imgur.com/mxONqpx.png">
 
->
+> 출력 유닛의 활성화와 관련된 에러의 파생 함수는 위에서 첫 번째 식과 같습니다.
+> 출력 유닛에 대한 상태와 관련된 활성화의 파생 함수는 두 번째 식과 같습니다.
 
 <img src = "https://imgur.com/Z01JBXH.png">
 
