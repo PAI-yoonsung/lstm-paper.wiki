@@ -1,6 +1,6 @@
 In feed-forward neural networks (FFNNs), sets of neurons are organised in layers, where each neuron computes a weighted sum of its inputs. 
 
-> feed-forward neural networks (FFNNs) 는 레이어에서 뉴런들의 모임들이 조직화되어있습니다. 각 뉴런은 입력값들의 가중치가 적용된 합을 계산합니다.
+> feed-forward neural networks (FFNNs) 는 레이어에서 조직화된 뉴런들의 모임입니다. 각 뉴런은 입력값들의 가중치가 적용된 합을 계산합니다.
 
 Input neurons take signals from the environment, and output neurons present signals to the
 environment. 
@@ -18,7 +18,7 @@ Feed-forward neural networks are loop-free and fully connected.
 This means that each neuron provides an input to each neuron in the following layer, and
 that none of the weights give an input to a neuron in a previous layer.
 
-> 이는 각 뉴런이 다른 레이어의 각 뉴런들에게 입력값을 제공한다는 것을 의미하고, 모든 가중치들은 이전 레이어의 뉴런에 입력을 주지 않는다는 것을 뜻합니다.
+> 이는 각 뉴런이 다른 레이어의 뉴런들에게 입력값을 제공한다는 것을 의미하고, 모든 가중치들은 이전 레이어의 뉴런에 입력을 주지 않는다는 것을 뜻합니다.
 
 The simplest type of neural feed-forward networks are single-layer perceptron
 networks. 
@@ -45,7 +45,7 @@ In the single-layer perceptron network, every single perceptron calculates the s
 
 The perceptron fires ‘1’ if the value is above the threshold value; 
 
-> 퍼셉트론의 값이 임계값 이상일 경우에는 1 로 활성화됩니다.
+> 퍼셉트론의 값이 임계값을 넘어갈 경우에는 1 로 활성화됩니다.
 
 otherwise, the perceptron takes the deactivated value, which is usually ‘-1’. 
 
@@ -57,7 +57,7 @@ The threshold value is typically zero.
 
 Sets of neurons organised in several layers can form multilayer, forwardconnected networks. 
 
-> 여러 레이어로 조직화된 뉴런의 집합들은 전방으로 연결되는 네트워크의 다중 레이어를 형성할 수 있습니다.
+> 여러 레이어로 조직화된 뉴런의 집합들은 전방으로 연결되는 다중 레이어 네트워크를 형성할 수 있습니다.
 
 The input and output layers are connected via at least one hidden layer, built from set(s) of hidden neurons. 
 
@@ -112,13 +112,12 @@ Then, error backpropagation applies all training samples to the neural network a
 
 <img src = "https://imgur.com/3yXyCab.png">
 
-The set of units of the network is N , I t H t O, where t is disjoint union, and I, H, O are the sets of input, hidden and output units, respectively.
 
-> 신경망 유닛들의 집합은 위의 공식과 같고, U 는 서로소 합집함 I, H, O 는 입력, 히든, 출력 유닛들의 집합입니다.
+> 신경망 유닛들의 집합은 위의 공식과 같고, U 는 서로소 합집합 I, H, O 는 입력, 히든, 출력 유닛들의 집합입니다.
 
 We denote input units by i, hidden units by h and output units by o. 
 
-> 또한, 우리는 입력 유닛을 i, 히든 유닛은 h, 출력 유닛은 o 라고 칭합니다.
+> 또한, 여기서는 입력 유닛을 i, 히든 유닛은 h, 출력 유닛은 o 라고 칭할 것입니다.
 
 For convenience, we define the set of non-input units U , H t O. 
 
@@ -142,157 +141,69 @@ For each component of the external input vector we find a corresponding input un
 
 <img src = "https://imgur.com/RV1SZst.png">
 
+> non 입력 유닛 u ∈ U 에 대해, y_u 라고 명시된 u 의 출력은, (1)의 식과 같이 시그모이드 활성화 함수를 사용하는 것으로 정의된다. 
+> s_u 는 u 의 상태를 의미하고, 이것은 (2)의 식과 같이 정의된다.
+> b_u 는 u 의 편향을 의미하고, z_u 는 u의 가중치가 적용된 입력을 뜻한다. 이는 (3)의 식처럼 표현될 수 있다.
 
+where X[v,u] is the information that v passes as input to u, and Pre (u) is the set of units v that preceed u; that is, input units, and hidden units that feed their outputs yv (see Equation (1)) multiplied by the corresponding weight W[v,u] to the unit u.
 
-For the non-input unit u ∈ U, the output of u, written yu, is defined using
-the sigmoid activation function by
-yu =
-1
-1 + e−su
-(1)
-where su is the state of u, and it is defined by
-su = zu + bu; (2)
-where bu is the bias of u, and zu is the weighted input of u, defined in turn by
-zu =
-X
-v
-W[v,u]X[v,u]
-, with v ∈ Pre (u)
-=
-X
-v
-W[v,u]yv;
-(3)
-where X[v,u]
-is the information that v passes as input to u, and Pre (u) is the set
-of units v that preceed u; that is, input units, and hidden units that feed their
-outputs yv (see Equation (1)) multiplied by the corresponding weight W[v,u] to
-the unit u.
+> X[v,u] 는 v가 u를 향한 입력으로 들어간다는 정보를 의미하고, Pre(u) 는 u보다 앞서가는 유닛 v들의 집합이다. 즉, 유닛 u 를 향해 출력 y_v를 상호되는 가중치 W[v,u] 를 곱하여 넘기는 입력 유닛들과 히든 유닛들을 뜻한다.
+
 Starting from the input layer, the inputs are propagated forwards through
-the network until the output units are reached at the output layer. Then,
-the output units produce an observable output (the network output) y. More
-precisely, for o ∈ O, its output yo corresponds to the o
-th component of y.
-Next, the backpropagation learning algorithm propagates the error backwards, and the weights and biases are updated such that we reduce the error
-with respect to the present training sample. Starting from the output layer,
-the algorithm compares the network output yo with the corresponding desired
-target output do. It calculates the error eo for each output neuron using some
-error function to be minimised. The error eo is computed as
-eo = (do − yo)
-and we have the following notion of overall error of the network
-E =
-1
-2
-X
-o∈O
-e
-2
-o
-9
-To update the weight W[u,v]
-, we will use the formula
-∆W[u,v] = −η
-∂E
-∂W[u,v]
-where η is the learning rate. We now make use of the factors ∂yu
-∂yu
-and ∂su
-∂su
-to
-calculate the weight update by deriving the error with respect to the activation,
-and the activation in terms of the state, and in turn the derivative of the state
-with respect to the weight:
-∆W[u,v] = −η
-∂E
-∂yu
-∂yu
-∂su
-∂su
-∂W[u,v]
-.
-The derivative of the error with respect to the activation for output units is
-∂E
-∂yo
-= −(do − yo),
-now, the derivative of the activation with respect to the state for output units
-is
-∂yo
-∂so
-= yo(1 − yo),
-and the derivative of the state with respect to a weight that connects the hidden
-unit h to the output unit o is
-∂su
-∂W[u,v]
-= yh
-Let us define, for the output unit o, the error signal by
-ϑo = −
-∂E
-∂yo
-∂yo
-∂so
-(4)
-for output units we have that
-ϑo = (do − yo)yo(1 − yo), (5)
-and we see that we can update the weight between the hidden unit h and the
-output unit o by
-∆W[h,o] = ηϑoyh.
-Now, for a hidden unit h, if we consider that its notion of error is related
-to how much it contributed to the production of a faulty output, then we can
-backpropagate the error from the output units that h sends signals to; more precisely, for an input unit i, we need to expand the equation ∆W[i,h] = −η
-∂E
-∂W[i,h]
-to
-∆W[i,h] = −η
-X
-o
-∂E
-∂yo
-∂yo
-∂so
-∂so
-∂yh
-∂yh
-∂sh
-∂sh
-∂W[i,h]
-with o ∈ Suc (h).
-where Suc (h) is the set of units that succeed h; that is, the units that are fed
-with the output of h as part of their input. By solving the partial derivatives,
-we obtain
-∆W[i,h] = −η
-X
-o
+the network until the output units are reached at the output layer. 
 
-ϑoW[h,o]
- ∂yh
-∂sh
-∂sh
-∂W[i,h]
-= η
-X
-o
+> 입력 레이어부터 시작하여, 입력들은 네트워크를 통해 출력 유닛들이 출력 레이어에 도달할 때 까지 앞으로 전달하게 됩니다.
 
-ϑoW[h,o]
-
-yh(1 − yh)yi
-.
+Then, the output units produce an observable output (the network output) y. 
 
-Figure 5: This figure shows a feed-forward neural network.
-If we define the error signal of the hidden unit h by
-ϑh =
-X
-o
+> 그 후, 출력 유닛들은 관찰가능한 출력(네트워크 출력) y 를 만들게 됩니다.
 
-ϑoW[h,o]
-
-yh(1 − yh); with o ∈ Suc (h),
-then we have a uniform expression for weight change; that is,
-∆W[v,u] = ηϑuyv.
-We calculate ∆W[v,u] again and again until all network outputs are within
-an acceptable range, or some other terminating condition is reached
+More precisely, for o ∈ O, its output yo corresponds to the o th component of y.
+
+> 더 정확하게는, o ∈ O 에 대해서, 출력 y_o 은 y의 o 번째 구성 요소와 상호작용 합니다.
+
+
+Next, the backpropagation learning algorithm propagates the error backwards, and the weights and biases are updated such that we reduce the error with respect to the present training sample. 
+
+> 다음으로, 역전파 학습 알고리즘은 에러를 후방으로 전달하고, 가중치와 편향을 현재 훈련 샘플에서 에러를 줄이도록 업데이트합니다.
+
+Starting from the output layer, the algorithm compares the network output yo with the corresponding desired target output do. 
+
+> 해당 알고리즘은 출력 레이어부터 시작하여, 네트워크의 출력인 y_o 와 상호되는 목표 출력인 d_o 을 비교하게 됩니다.
+
+It calculates the error e_o for each output neuron using some error function to be minimised. 
+
+> 해당 알고리즘은 각 출력 뉴런의 에러 e_o 를 최소화하기 위한 몇몇 에러 함수를 사용하여 계산합니다.
+
+<img src = "https://imgur.com/4s0h9fO.png">
+
+> 에러 e_o 은 위 그림의 첫 번째 공식으로 계산되고, 네트워크의 전반적인 에러를 계산하기 위하여 두 번째 공식을 사용합니다.
+
+<img src = "https://imgur.com/8TuCZiA.png">
+
+> 가중치 W[u,v] 를 갱신하기 위해, 우리는 위 그림에서 첫 번째 공식을 사용할 것입니다.
+> η 는 러닝 레이트를 뜻합니다. 이제 우리는 요소(위 그림에서 파셜y, 파셜s)를 활용하여 활성화와 관련된 에러를 미분하는 것을 가중치를 계산하고, `상태 및 가중치에 대한 주의 파생상품을 계산합니다.(?)`
+
+<img src = "https://imgur.com/mxONqpx.png">
+
+>
+
+<img src = "https://imgur.com/Z01JBXH.png">
+
+>
+
+<img src = "https://imgur.com/1zrrB3R.png">
+
+>
+
+<img src = "https://imgur.com/lRw3gAF.png">
+
+>
 
 dictionary
 
 organised : 조직화되다
 iterative : 반복적인
 differentiable : 미분 가능한
+preceed : 앞서다
+propagate : 전달하다
