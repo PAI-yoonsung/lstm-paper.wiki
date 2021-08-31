@@ -136,9 +136,13 @@ To model the external input that the neural network receives, we use the externa
 
 > 신경망이 받아들이는 외부 입력을 모델링하기 위해, 우리는 외부 입력 벡터 x = <x1, . . . , xn> 를 사용합니다.
 
-For each component of the external input vector we find a corresponding input unit that models it, so the output of the i_th input unit should be equal i_th component of the input to the network (i.e., xi), and consequently |I| = n.
+For each component of the external input vector we find a corresponding input unit that models it, so the output of the i^th input unit should be equal i^th component of the input to the network (i.e., xi), and consequently |I| = n.
 
-> 각 외부 입력 벡터의 구성요소를 모델링하기 위해 우리가 발견한 상호 작용하는 입력 유닛은, 
+> 각 외부 입력 벡터의 구성요소를 모델링하는 상호 입력 유닛을 찾습니다, 그러므로 i^th 번째 입력 유닛의 출력은 네트워크에 대한 입력의 i^th 번째 구성요소와 동일해야 하고 (i.e., xi) 결론적으로 |I| = n 이 됩니다.
+
+<img src = "https://imgur.com/RV1SZst.png">
+
+
 
 For the non-input unit u ∈ U, the output of u, written yu, is defined using
 the sigmoid activation function by
