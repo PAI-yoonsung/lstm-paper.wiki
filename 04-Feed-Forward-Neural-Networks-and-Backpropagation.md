@@ -191,7 +191,9 @@ It calculates the error e_o for each output neuron using some error function to 
 
 <img src = "https://imgur.com/Z01JBXH.png">
 
->
+> 출력 유닛을 o 에 대하여, 에러 신호는 (4) 식과 같습니다
+> 출력 유닛들에대해서, 우리는 (5) 식을 갖습니다.
+> 또한 히든 유닛 h 와 출력 유닛 o 사이의 가중치를 다음과 같이 업데이트할 수 있습니다.
 
 <img src = "https://imgur.com/1zrrB3R.png">
 
