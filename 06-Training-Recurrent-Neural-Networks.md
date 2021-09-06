@@ -55,3 +55,7 @@ Then, the error is injected backwards into the network and the weight updates fo
 The weights in the recurrent version of the network are updated with the sum of its deltas over all time steps.
 
 > 신경망의 순환 버전의 가중치들은 모든 타임스탭이 종료된 이후의 델타값들의 합에 대하여 갱신된다.
+
+<img src = "https://imgur.com/8yLcfgf.png">
+
+> 그림은 2개의 뉴런 레이어를 가진 간단한 완전 연결 신경망을 보여준다. 각각의 타임 스탭에 대하여 분리된 레이어를 갖는 a와 동일하지만 반복 이후 펼쳐진 네트워크는 b에 그려져있다. 후자는 순전파 신경망을 표현한 것이다.
