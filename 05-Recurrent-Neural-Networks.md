@@ -45,9 +45,12 @@ Figures 5 and 6 show a standard feed-forward network in comparison with such an 
 
 > 그림 5, 6은 Elman 네트워크와 일반적인 순전파 네트워크의 비교를 보여준다.
 
-1
-Figure 6: This figure shows an Elman neural network.
+<img src = "https://imgur.com/ThHNQ3A.png">
+
+<img src = "https://imgur.com/43dPUNM.png">
 Figure 7: This figure shows a partially recurrent neural network with selffeedback in the hidden layer.
+
+> 이 그림은 히든 레이어 안에  부분 순환신경망을 보여줍니다.
 
 Jordan networks have a similar structure to Elman networks, but the context cells are instead fed by the output layer. 
 > Jordan 네트워크는 Elman 네트워크와 비슷한 구조를 갖지만, 문맥셀이 출력 레이어에 의해 응답을 받습니다.
@@ -91,6 +94,8 @@ In RTRL, the gradient information is forward propagated.
 Here, the data is collected online from the Figure 8: This figure shows a fully recurrent neural network (RNN) with selffeedback connections.
 
 > 여기서, 데이터는 Figure 8 에서 온라인으로 모이게 됩니다. 이 그림은 자기 응답 연결이 있는 완전 순환 신경망을 보여줍니다.
+
+<img src = "https://imgur.com/oeAOLvA.png">
 
 system and the model is learned during collection. 
 
