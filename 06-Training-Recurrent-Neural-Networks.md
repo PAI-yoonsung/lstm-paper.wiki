@@ -147,3 +147,4 @@ interval: 간격
 obsolete: 쓸모없는, 필요없는
 notion: 개념
 assume: 추정하다
+equation: 방정식
