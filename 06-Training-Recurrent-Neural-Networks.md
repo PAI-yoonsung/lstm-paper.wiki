@@ -8,7 +8,7 @@ The main difference between BPTT and RTRL is the way the weight changes are calc
 
 The original formulation of LSTM-RNNs used a combination of BPTT and RTRL. 
 
-> LSTM-RNNs 의 원본 계산식은 BPTT 와 RTRL 의 조합을 사용한다.
+> LSTM-RNNs 의 초창기 계산식은 BPTT 와 RTRL 의 조합을 사용한ㅎ다.
 
 Therefore we cover both learning algorithms in short.
 
@@ -58,4 +58,36 @@ The weights in the recurrent version of the network are updated with the sum of 
 
 <img src = "https://imgur.com/8yLcfgf.png">
 
-> 그림은 2개의 뉴런 레이어를 가진 간단한 완전 연결 신경망을 보여준다. 각각의 타임 스탭에 대하여 분리된 레이어를 갖는 a와 동일하지만 반복 이후 펼쳐진 네트워크는 b에 그려져있다. 후자는 순전파 신경망을 표현한 것이다.
+> Figure 9 는 2개의 뉴런 레이어를 가진 간단한 완전 연결 신경망을 보여준다. 각각의 타임 스탭에 대하여 분리된 레이어를 갖는 a와 동일하지만 반복 이후 펼쳐진 네트워크는 b에 그려져있다. 후자는 순전파 신경망을 표현한 것이다.
+
+
+<img src = "https://imgur.com/aRZDQpw.png">
+
+> t 는 위의 6번 공식에 의해 주어지게 된다.
+> 또한 7번 공식의 가중치가 적용된 입력값도 함께 적용된다.
+
+where v ∈ U ∩Pre (u) and i ∈ I, the set of input units. 
+
+> v ∈ U ∩ Pre (u) 와 i ∈ I 는 입력 유닛들의 집합을 나타낸다.
+
+Note that the inputs to u at time τ +1 are of two types: the environmental input that arrives at time τ +1 via the input units, and the recurrent output from all non-input units in the network produced at time τ . 
+
+> τ +1 타임일 때, u 를 향한 입력값들은 두 가지 타입이 있다: 입력 유닛에 의해 τ +1 타임에 도착하는 환경 입력과 τ 시타임에 네트워크에서 생성된 모든 non-입력 유닛들로부터 오는 순환 출력이다.
+
+If the network is fully connected, then U ∩ Pre (u) is equal to the set U of non-input units. 
+
+> 만약 네트워크가 완전 연결이라면, U ∩ Pre(u) 는 non-입력 유닛의 집합 U와 동일하다.
+
+Let T(τ ) be the set of non-input units for which, at time τ , the output value yu(τ ) of the unit u ∈ T(τ ) should match some target value du(τ ). 
+
+> T(τ) 를 τ 타임의 non-입력 유닛들의 집합이라고 둘 때, u ∈ T(τ ) 유닛의 출력값 yu(τ ) 는 일부 목적 변수 du(τ ) 와 일치해야 한다.
+
+The cost function is the summed error E_total(t', t) for the epoch t', t' + 1, . . . , t, which we want to minimise using a learning algorithm.
+
+> 비용 함수는 에포크 t' 에서 t 까지에 대한 에러의 총합 E_total(t', t) 이다. 우리는 이 에러의 총합을 학습 알고리즘을 사용하여 최소화하는 것을 목표로 한다.
+
+<img src = "https://imgur.com/KA3C5Wc.png">
+
+> 에러의 총합은 8번 공식에 의해 정의된다.
+> 타임 τ 에서의 에러 E(τ) 는 목적 함수로 squared error 를 사용하여 정의된다. (9번 공식)
+> 타임 τ 에서의 non-입력 유닛 u 의 에러 e_u(τ ) 는 10번 공식을 통해 정의된다.
