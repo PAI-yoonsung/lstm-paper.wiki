@@ -91,3 +91,59 @@ The cost function is the summed error E_total(t', t) for the epoch t', t' + 1, .
 > 에러의 총합은 8번 공식에 의해 정의된다.
 > 타임 τ 에서의 에러 E(τ) 는 목적 함수로 squared error 를 사용하여 정의된다. (9번 공식)
 > 타임 τ 에서의 non-입력 유닛 u 의 에러 e_u(τ ) 는 10번 공식을 통해 정의된다.
+
+<img src = "https://imgur.com/ypGyfFq.png">
+
+> 가중치를 적용시키기 위해, τ 타임의 non-입력 유닛 u 의 에러 신호 ϑ_u(τ) 11번 공식과 같이 정의된다.  
+> ϑ_u 를 풀게 되면, 12번 식과 동일한 것을 얻게된다.
+
+> t' 시간의 역전파 계산 이후, 가중치는 순환 버전 네트워크의 ∆W[u,v]를 갱신한다. 이는 모든 타임 스탭에 대해 상응하는 가중치 갱신들을 합치는 것으로 마치게 된다.
+
+> BPTT 에 대한 더 자세한  정보는 [74],[62],[76] 에 나와있다.
+
+### 
+6.2 Real-Time Recurrent Learning
+
+
+The RTRL algorithm does not require error propagation. 
+
+> RTRL 알고리즘에서는 에러 전파가 필요하지 않다.
+
+All the information necessary to compute the gradient is collected as the input stream is presented to the network. 
+
+> 기울기를 계산하기 위해 필요한 모든 정보는 네트워크로 제공되는 입력 스트림에 의해 모아지게 된다.
+
+This makes a dedicated training interval obsolete. 
+
+> 이는 특정한 훈련 간격을 필요하지 않게 합니다.
+
+The algorithm comes at significant computational cost per update cycle, and the stored information is non-local; i.e., we need an additional notion called sensitivity of the output, which we’ll explain later. 
+
+> 이 알고리즘은 매 갱신 사이클마다 상당한 계산 자원이 들고, 저장되는 정보가 non-로컬 하다. 즉, 출력의 민감도라 불리우는 추가적인 개념이 필요하고, 이는 나중에 설명할 것이다.
+
+Nevertheless, the memory required depends only on the size of the network and not on the size of the input.
+
+> 반면에, 메모리 요구량은 입력의 크기가 아닌 오직 네트워크의 크기에 의존한다.
+
+Following the notation from the previous section, we will now define for the network units v ∈ I ∪ U and u, k ∈ U, and the time steps t' ≤ τ ≤ t. 
+
+> 다음은 이전 섹션에 나왔던 개념으로, 네트워크 유닛 v ∈ I ∪ U and u, k ∈ U 그리고 타임 스탭 t' ≤ τ ≤ t 를 정의한다.
+
+Unlike BPTT, in RTRL we assume the existence of a label d_k(τ ) at every time τ (given that it is an online algorithm) for every non-input unit k, so the training objective is to minimise the overall network error, which is given at time step τ by
+
+> BPTT 와는 달리, RTRL은 모든 non-입력 유닛 k에 대하여 모든 타임 τ(온라인 알고리즘에서 주어진) 에서 라벨 d_k(τ) 의 존재를 추정한다. 즉, 학습 목적은 다음의 공식을 통해 타임 스탭 τ에서 주어지는 전반적인 네트워크 에러를 최소화하는 것이다. 
+
+<img src = "https://imgur.com/RmWl3dY.png">
+
+> 우리는 총 에러의 기울기를 계산하는 방정식 8이 모든 이전 타임 스탭과 현재 타임 스탭의 기울기들의 합이라는 결론을 지을 수 있다.
+
+<img src = "https://imgur.com/rWxchk3.png">
+
+### dictionary
+unroll: 풀다
+stream: (사전적 의미)흐름, (데이터 관점)데이터,패킷,비트 등의 일련의 연속성을 갖는 흐름
+dedicated: 특정한
+interval: 간격
+obsolete: 쓸모없는, 필요없는
+notion: 개념
+assume: 추정하다
