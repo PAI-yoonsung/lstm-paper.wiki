@@ -135,9 +135,87 @@ Unlike BPTT, in RTRL we assume the existence of a label d_k(τ ) at every time �
 
 <img src = "https://imgur.com/RmWl3dY.png">
 
+
+We conclude from Equation 8 that the gradient of the total error is also the sum of the gradient for all previous time steps and the current time step:
+
 > 우리는 총 에러의 기울기를 계산하는 방정식 8이 모든 이전 타임 스탭과 현재 타임 스탭의 기울기들의 합이라는 결론을 지을 수 있다.
 
 <img src = "https://imgur.com/rWxchk3.png">
+
+During presentation of the time series to the network, we need to accumulate the values of the gradient at each time step. Thus, we can also keep track of the weight changes ∆W[u,v](τ ). After presentation, the overall weight change for W[u,v] is then given by
+
+> 네트워크에 시계열이 존재하는 동안, 각 타임스탭의 기울기 값들을 누적시켜야 한다. 그러므로, 기울기의 변화 ∆W[u,v](τ ) 를 쫓아가야 한다. 존재 이후, 전반적인 W[u,v] 에 대한 가중치 변화는 다음과 같이 주어진다.
+
+<img src = "https://imgur.com/LC9gTha.png">
+
+> 가중치 변화를 얻기 위해서는, 위 그림에서 두 번째 식을 사용해 계산해야 한다. 각 타임스탭 t 에 대해서, 경사하강법에 따라 방정식을 펼친 이후 와, 방정식 9를 적용시키는 것으로, 아래의 14번과 같은 공식을 얻을 수 있다.
+
+<img src = "https://imgur.com/9swHu8N.png">
+
+Since the error ek(τ ) = dk(τ ) − yk(τ ) is always known, we need to find a way to calculate the second factor only. We define the quantity
+
+> 에러 e_k(τ ) = d_k(τ ) − y_k(τ ) 는 언제나 알려져있기 때문에, 두 번째 요소(?) 만 찾으면 된다. 그 방정식은 다음 15번 공식과 같이 정의된다.
+
+<img src = "https://imgur.com/9swHu8N.png">
+
+which measures the sensitivity of the output of unit k at time τ to a small change in the weight W[u,v], in due consideration of the effect of such a change in the weight over the entire network trajectory from time t' to t. 
+
+> 해당 식은 타입 τ 에서 유닛 k 의 가중치 W[u,v] 안에서의 작은 변화에 대한 출력의 감도를 측정한다. 타임 t' 에서 t 방향으로 가는 네트워크 전반에 걸친 가중치에서의 이러한 변화 영향을 고려한(?)
+
+The weight W[u,v] does not have to be connected to unit k, which makes the algorithm non-local.
+
+> 가중치 W[u,v] 는 유닛 k 와 반드시 연결될 필요는 없다. 이 사실은 이 알고리즘을 non-local 하게 만든다.
+
+Local changes in the network can have an effect anywhere in the network.
+
+> 네트워크에서 로컬 변화는 네트워크 어디서든 영향을 미칠 수 있다.
+
+In RTRL, the gradient information is forward-propagated. Using Equations 6 and 7, the output y_k(t + 1) at time step t + 1 is given by
+
+> RTRL 에서 기울기 정보는 전방으로 전파된다. 방정식 6과 7을 사용하여, 타임 스탭 t + 1 에서의 출력 y_k(t + 1) 는 16번과 같이 주어진다.
+
+<img src="https://imgur.com/9swHu8N.png">
+
+> 가중치가 적용된 인풋을 함께 적용시킬 경우, 17번 공식같이 된다.
+> 방정식 15, 16, 17 에 차이를 두는 것으로 인해, 모든 타임 스탭 ≥ t + 1 결과를 다음과 같이 계산할 수 있다.
+
+<img src="https://imgur.com/3qBwLEq.png">
+
+> δ_uk 는 Kronecker delta(?) 이고, 이는 
+
+        δ_uk = 1 if u = k  
+               0 if otherwise
+
+> 여기서, 네트워크의 초기 상태는 가중치에 대해 기능적 의존성을 갖고 있지 않다는 가정 하에, 첫 번째 타임 스탭의 미분은 다음과 같다.
+
+<img src="https://imgur.com/QTrEpOg.png">
+
+Equation 18 shows how p
+k
+uv(t + 1) can be calculated in terms of p
+k
+uv(t). In
+this sense, the learning algorithm becomes incremental, so that we can learn
+as we receive new inputs (in real time), and we no longer need to perform
+back-propagation through time.
+Knowing the initial value for p
+k
+uv at time t
+0
+from Equation 19, we can recursively calculate the quantities p
+k
+uv for the first and all subsequent time steps
+using Equation 18. Note that p
+k
+uv(τ ) uses the values of W[u,v] at t
+0
+, and not
+values in-between t
+0 and τ . Combining these values with the error vector e(τ )
+for that time step, using Equation 14, we can finally calculate the negative error
+gradient 5W E(τ ). The final weight change for W[u,v] can be calculated using
+Equations 14 and 13.
+A more detailed description of the RTRL algorithm is given in [75] and [76].
 
 ### dictionary
 unroll: 풀다
@@ -148,3 +226,4 @@ obsolete: 쓸모없는, 필요없는
 notion: 개념
 assume: 추정하다
 equation: 방정식
+trajectory: 방향, 궤적
