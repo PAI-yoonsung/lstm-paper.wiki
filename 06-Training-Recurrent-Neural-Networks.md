@@ -199,28 +199,30 @@ Equation 18 shows how p^k_uv(t + 1) can be calculated in terms of p^k_uv(t).
 
 In this sense, the learning algorithm becomes incremental, so that we can learn as we receive new inputs (in real time), and we no longer need to perform back-propagation through time.
 
-> 이 개념에서, 학습 알고리즘은 
+> 이 개념에서, 학습 알고리즘은 증분이 되고(?), 새로운 입력을 실시간으로 받기 때문에 학습시킬 수 있다. 그러므로, 더 이상 시간 내내(?) 역전파를 수행할 필요가 없어진다.
 
-Knowing the initial value for p
-k
-uv at time t
-0
-from Equation 19, we can recursively calculate the quantities p
-k
-uv for the first and all subsequent time steps
-using Equation 18. Note that p
-k
-uv(τ ) uses the values of W[u,v] at t
-0
-, and not
-values in-between t
-0 and τ . Combining these values with the error vector e(τ )
-for that time step, using Equation 14, we can finally calculate the negative error
-gradient 5W E(τ ). The final weight change for W[u,v] can be calculated using
-Equations 14 and 13.
+Knowing the initial value for p^k_uv at time t' from Equation 19, we can recursively calculate the quantities p^k_uv for the first and all subsequent time steps using Equation 18.
+
+> 공식 19로부터 시간 t' 에서의 p^k_uv 에 대한 초기값을 아는 것은, 18번 방정식을 사용하는 첫 번째와 후속의 모든 타임 스탭에 대해 p^k_uv의 양을 순환적으로 계산할 수 있다.
+
+Note that p^k_uv(τ ) uses the values of W[u,v] at t', and not values in-between t' and τ.
+
+> p^k_uv(τ) 는 타임 t' 에서의 W[u,v] 를 사용하는 것이지, 타임 t'와 τ 사이의 값을 사용하는 것이 아니라는 점을 주의하여야 한다.
+
+Combining these values with the error vector e(τ ) for that time step, using Equation 14, we can finally calculate the negative error gradient ∇WE(τ ). 
+
+> 방정식 14를 사용하여 타임 스탭 τ 에 대한 에러 벡터 e(τ ) 값들을 합치는 것으로, 마침내 네거티브 에러 기울기 ∇WE(τ ) 를 계산하는 것이 가능하다.
+
+The final weight change for W[u,v] can be calculated using Equations 14 and 13.
+
+> W[u,v]에 대한 최종 가중치 변경은 방정식 14와 13을 통해 계산할 수 있다.
+
 A more detailed description of the RTRL algorithm is given in [75] and [76].
 
+> RTRL 알고리즘에 대한 더욱 상세한 묘사는 [75], [76] 에 나와있다.
+
 ### dictionary
+recurrent: 순환하는
 unroll: 풀다
 stream: (사전적 의미)흐름, (데이터 관점)데이터,패킷,비트 등의 일련의 연속성을 갖는 흐름
 dedicated: 특정한
@@ -231,3 +233,4 @@ assume: 추정하다
 equation: 방정식
 trajectory: 방향, 궤적
 incremental: 증분(?)
+perform: 이행하다, 수행하다
