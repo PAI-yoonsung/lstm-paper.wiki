@@ -156,7 +156,7 @@ Since the error ek(τ ) = dk(τ ) − yk(τ ) is always known, we need to find a
 
 > 에러 e_k(τ ) = d_k(τ ) − y_k(τ ) 는 언제나 알려져있기 때문에, 두 번째 요소(?) 만 찾으면 된다. 그 방정식은 다음 15번 공식과 같이 정의된다.
 
-<img src = "https://imgur.com/9swHu8N.png">
+<img src = "https://imgur.com/7Zmpz3G.png">
 
 which measures the sensitivity of the output of unit k at time τ to a small change in the weight W[u,v], in due consideration of the effect of such a change in the weight over the entire network trajectory from time t' to t. 
 
@@ -174,10 +174,13 @@ In RTRL, the gradient information is forward-propagated. Using Equations 6 and 7
 
 > RTRL 에서 기울기 정보는 전방으로 전파된다. 방정식 6과 7을 사용하여, 타임 스탭 t + 1 에서의 출력 y_k(t + 1) 는 16번과 같이 주어진다.
 
-<img src="https://imgur.com/9swHu8N.png">
+<img src="https://imgur.com/WGSBGat.png">
 
 > 가중치가 적용된 인풋을 함께 적용시킬 경우, 17번 공식같이 된다.
-> 방정식 15, 16, 17 에 차이를 두는 것으로 인해, 모든 타임 스탭 ≥ t + 1 결과를 다음과 같이 계산할 수 있다.
+
+<img src="https://imgur.com/QN5rXyE.png">
+
+> 방정식 15, 16, 17 에 차이를 두는 것으로, 모든 타임 스탭 ≥ t + 1 결과를 다음과 같이 계산할 수 있다.
 
 <img src="https://imgur.com/3qBwLEq.png">
 
@@ -190,14 +193,14 @@ In RTRL, the gradient information is forward-propagated. Using Equations 6 and 7
 
 <img src="https://imgur.com/QTrEpOg.png">
 
-Equation 18 shows how p
-k
-uv(t + 1) can be calculated in terms of p
-k
-uv(t). In
-this sense, the learning algorithm becomes incremental, so that we can learn
-as we receive new inputs (in real time), and we no longer need to perform
-back-propagation through time.
+Equation 18 shows how p^k_uv(t + 1) can be calculated in terms of p^k_uv(t). 
+
+> 방정식 18번은 p^k_uv(t) 의 관점에서 어떻게 p^k_uv(t + 1) 가 계산되는 지를 보여준다.
+
+In this sense, the learning algorithm becomes incremental, so that we can learn as we receive new inputs (in real time), and we no longer need to perform back-propagation through time.
+
+> 이 개념에서, 학습 알고리즘은 
+
 Knowing the initial value for p
 k
 uv at time t
@@ -227,3 +230,4 @@ notion: 개념
 assume: 추정하다
 equation: 방정식
 trajectory: 방향, 궤적
+incremental: 증분(?)
