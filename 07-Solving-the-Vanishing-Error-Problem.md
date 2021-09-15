@@ -12,7 +12,7 @@ Over many time steps the error therefore typically blows-up or vanishes ([5, 42]
 
 Blown-up error signals lead straight to oscillating weights, whereas with a vanishing error, learning takes an unacceptable amount of time, or does not work at all.
 
-> 폭발한 에러 신호는 진동하는 가중치로 직결되는 반면, 사라지는 오류는, 학습에 있을 수 없는 시간이 걸리게 되거나, 작동하지 않게 된다.
+> 폭발한 에러 신호는 진동하는 가중치로 직결되는 반면, 사라지는 오류는, 학습에 과하게 오랜 시간이 걸리게 되거나, 작동하지 않게 된다.
 
 <img src = "https://imgur.com/pMIsGB6.png">
 
