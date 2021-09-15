@@ -86,7 +86,7 @@ Single perceptrons are limited to learning only functions that are linearly sepa
 
 In general, a problem is linear and the classes are linearly separable in an n-dimensional space if the decision surface is an (n − 1)-dimensional hyperplane.
 
-> 일반적으로, 결정 표면이 (n-1) 차원의 하이퍼플레인일 경우, 해당 문제는 선형이고 클래스들이 n차원 공간에서 선형으로 분리 가능합니다.
+> 일반적으로, 결정 표면이 (n-1) 차원의 하이퍼플레인(?)일 경우, 해당 문제는 선형이고 클래스들이 n차원 공간에서 선형으로 분리 가능합니다.
 
 The general structure of a perceptron is shown in Figure 1.
 
