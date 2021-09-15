@@ -31,7 +31,7 @@ The perceptron takes a vector of real-valued input values, all of which are weig
 
 In a previous perceptron training phase, the perceptron learns these weights on the basis of training data. 
 
-> 이전 퍼셉트론의 훈련 단계에서,퍼셉트론은 학습 데이터를 기반으로한 가중치들을 학습하게 됩니다.
+> 이전의 퍼셉트론 훈련 단계에서, 퍼셉트론은 학습 데이터를 기반으로한 가중치들을 학습하게 됩니다.
 
 It sums all weighted input values and ‘fires’ if the resultant value is above a pre-defined threshold. 
 
