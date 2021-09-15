@@ -8,7 +8,7 @@ Each unit takes a number of real-valued inputs and produces a single real-valued
 
 Based on the connectivity between the threshold units and element parameters, these networks can model complex global behaviour.
 
-> 임계 유닛들과 속성 파라미터들 사이의 연결을 기반으로, 네트워크의 복잡한 전역 행동들을 모델링할 수 있습니다.
+> 임계 유닛들과 속성 파라미터들 사이의 연결을 기반으로, 네트워크가 복잡한 전역 행동들을 모델링할 수 있습니다.
 
 ### 3.1 The Perceptron  
 
