@@ -1,6 +1,6 @@
 Artificial Neural Networks consist of a densely interconnected group of simple neuron-like threshold switching units. 
 
-> 인공 신경망은 빽빽하게 서로 연결된 뉴런과도 같은 임계점 스위칭 유닛들의 그룹으로 구성됩니다.
+> 인공 신경망은 빽빽하게 서로 연결된 뉴런과 같은 역할을 하는 임계점 스위칭 유닛들의 그룹으로 구성됩니다.
 
 Each unit takes a number of real-valued inputs and produces a single real-valued output. 
 
