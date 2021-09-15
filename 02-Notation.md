@@ -13,10 +13,10 @@ In this article we use the following notation:
 * The set of units with connections from a unit u; i.e., its successors, is Suc (u)
 * The weight that connects the unit v to the unit u is W[v,u].
 * The input of a unit u coming from a unit v is denoted by X[v,u]
-* The weighted input of the unit u is zu.
-* The bias of the unit u is bu.
-* The state of the unit u is su.
-* The squashing function of the unit u is fu.
-* The error of the unit u is eu.
-* The error signal of the unit u is ϑu.
-* The output sensitivity of the unit k with respect to the weight W[u,v] is p k uv.
+* The weighted input of the unit u is z_u.
+* The bias of the unit u is b_u.
+* The state of the unit u is s_u.
+* The squashing function of the unit u is f_u.
+* The error of the unit u is e_u.
+* The error signal of the unit u is ϑ_u.
+* The output sensitivity of the unit k with respect to the weight W[u,v] is p^k_uv.
