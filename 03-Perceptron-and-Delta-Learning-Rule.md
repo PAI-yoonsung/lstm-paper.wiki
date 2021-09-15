@@ -47,7 +47,7 @@ The deactivated value of the perceptron is ‘−1’, and the threshold value i
 
 As we only have one unit for the perceptron, we omit the subindexes that refer to the unit. 
 
-> 우리는 단일 퍼셉트론 유닛을 갖고 있기 때문에, 우리는 유닛을 참조하는 서브인덱스(?) 를 배출하게 됩니다.
+> 우리는 단일 퍼셉트론 유닛을 갖고 있기 때문에, 우리는 유닛을 참조하는 서브인덱스(?) 는 생략하게 됩니다.
 
 <img src = https://imgur.com/figIzse.png>
 
