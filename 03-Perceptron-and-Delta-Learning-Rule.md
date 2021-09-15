@@ -152,7 +152,7 @@ In cases of misclassification, it then modifies the weights accordingly.
 
 [55] show that in a finite time, the perceptron will converge to reproduce the correct behaviour, provided that the training examples are linearly separable. 
 
-> [55] 논문은 제한된 시간 안에, 퍼셉트론은 제공받은 선형으로 분리가 가능한 훈련 예시에서 올바른 행동을 다시 생산해내기 위해, 수렴하게 될 것이라고 합니다.
+> [55] 논문은 제한된 시간 안에, 퍼셉트론은 선형으로 분리가 가능한 훈련 예시에서 제공된 올바른 행동을 다시 생산해내기 위해 수렴하게 될 것이라고 합니다.
 * [55] Marvin L. Minsky and Seymour A. Papert. Perceptrons: An introduction
 to computational geometry. Expanded. MIT Press, Cambridge, 1988.
 
@@ -162,12 +162,11 @@ Convergence is not assured if the training data is not linearly separable.
 
 A variety of training algorithms for perceptrons exist, of which the most common are the perceptron learning rule and the delta learning rule. 
 
-> 다양한 퍼셉트론의 훈련 알고리즘의 존재하는 가운데, 가장 일반적인 알고리즘은 퍼셉트론 훈련 룰과 델다 훈련 룰 입니다.
+> 다양한 퍼셉트론의 훈련 알고리즘이 존재하는 가운데, 가장 일반적인 알고리즘은 퍼셉트론 훈련 룰과 델다 훈련 룰 입니다.
 
-Both start with random weights and both guarantee convergence to an acceptable
-hypothesis. 
+Both start with random weights and both guarantee convergence to an acceptable hypothesis. 
 
-> 이 둘 모두 무작위한 가중치를 갖고 시작하여 받아들여질만한 가설로 수렴을 보장합니다.
+> 이 둘 모두 무작위한 가중치를 갖고 시작하여 받아들여질만한 가설로의 수렴을 보장합니다.
 
 Using the perceptron learning rule algorithm, the perceptron can learn from a set of samples A sample is a pair <x, d> where x is the input and d is its label. 
 
