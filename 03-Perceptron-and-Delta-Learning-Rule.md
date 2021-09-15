@@ -175,15 +175,13 @@ Using the perceptron learning rule algorithm, the perceptron can learn from a se
 
 For the sample <x, d>, given the input x = <x1, . . . , xn>, the old weight vector W = <W1, . . . , Wn> is updated to the new vector W' using the rule
 
-> 샘플 <x, d> 에 대하여, 주어진 입력 x = <x1, . . . , xn> 과 이전 단계의 가중치 벡터 W = <W1, . . . , Wn> 가 새로운 벡터 W' 가 다음의 룰을 통해 업데이트됩니다.
+> 샘플 <x, d> 의 경우, 입력값 x = <x1, . . . , xn> 가 주어지면, 이전의 가중치 벡터 W = <W1, . . . , Wn> 가 다음의 룰을 통해 새로운 벡터 W' 로 업데이트 됩니다.
 
 W'_i = W_i + ∆W_i,
 with
 ∆W_i = η(d − y)x_i,
 * 새로운 가중치 = 낡은 가중치 + ∆W_i
 * ∆W_i = 러닝 레이트 * (라벨값 - 예측값) * 입력값
-
-> 샘플 <x, d> 를 위해, 입력값 x = <x1, . . . , xn> 가 주어지고, 낡은 가중치 벡터 W = <W1, . . . , Wn> 가 위의 공식들을 통해 새로운 벡터 W' 로 업데이트 됩니다.
 
 where y is the output calculated using the input x and the weights W and η
 is the learning rate. 
