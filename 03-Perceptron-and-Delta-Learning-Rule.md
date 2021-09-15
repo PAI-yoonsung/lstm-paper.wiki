@@ -173,8 +173,9 @@ Using the perceptron learning rule algorithm, the perceptron can learn from a se
 > 퍼셉트론 학습 룰 알고리즘을 사용할 경우, 퍼셉트론은 샘플들의 세트인 A 를 통해 학습을 진행하게 됩니다. 샘플은 <x, d> 의 페어로 이루어져 있고, x 는 입력값, d 는 라벨값을 뜻합니다.
 
 
-For the sample <x, d>, given the input x = <x1, . . . , xn>, the old
-weight vector W = <W1, . . . , Wn> is updated to the new vector W' using the rule
+For the sample <x, d>, given the input x = <x1, . . . , xn>, the old weight vector W = <W1, . . . , Wn> is updated to the new vector W' using the rule
+
+> 샘플 <x, d> 에 대하여, 주어진 입력 x = <x1, . . . , xn> 과 이전 단계의 가중치 벡터 W = <W1, . . . , Wn> 가 새로운 벡터 W' 가 다음의 룰을 통해 업데이트됩니다.
 
 W'_i = W_i + ∆W_i,
 with
