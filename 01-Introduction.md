@@ -127,12 +127,12 @@ detail.
 > 이것은 LSTM과 확장성에 대해 자세히 서술한 첫 번째 문서입니다.
 
 ### dictionary
-supplementary material : 보조 자료
-notation : 표기법
-derivations : 파생물(?)
-Ideally : 이상적으로
-loosely : 느슨하게
-recurrent : 되풀이하는, 재발하는
-was addressed : 해결되다
-prone : ~하는 경향이 있는
-intention : 의도
+supplementary material : 보조 자료  
+notation : 표기법  
+derivations : 파생물(?)  
+Ideally : 이상적으로  
+loosely : 느슨하게  
+recurrent : 되풀이하는, 재발하는  
+was addressed : 해결되다  
+prone : ~하는 경향이 있는  
+intention : 의도  
