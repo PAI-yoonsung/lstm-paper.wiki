@@ -82,7 +82,7 @@ Other functions are only representable using networks of neurons.
 
 Single perceptrons are limited to learning only functions that are linearly separable. 
 
-> 단일 퍼셉트론들은 오직 선형으로 분리가 가능한 함수들을 배울 수 있도록 한정됩니다.
+> 단일 퍼셉트론들은 오직 선형으로 분리가 가능한 함수들만 배울 수 있습니다.
 
 In general, a problem is linear and the classes are linearly separable in an n-dimensional space if the decision surface is an (n − 1)-dimensional hyperplane.
 
