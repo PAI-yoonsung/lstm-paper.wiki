@@ -35,12 +35,11 @@ In a previous perceptron training phase, the perceptron learns these weights on 
 
 It sums all weighted input values and ‘fires’ if the resultant value is above a pre-defined threshold. 
 
-> 퍼셉트론은 결과값이 사전에 정의된 임계값보다 높을 경우 모든 가중치가 적용된 입력값들과 `fires` 를 합칩니다.
-* 여기서의 결과값은 이전 퍼셉트론의 결과값?
+> 퍼셉트론은 모든 가중치가 적용된 입력값들을 합치고, 만약 그 합쳐진 결과값이 사전에 정의된 임계값보다 높을 경우 촉진됩니다.
 
 The output of the perceptron is always Boolean, and it is considered to have fired if the output is ‘1’. 
 
-> 퍼셉트론의 결과값은 언제나 불리언 값이고, 만약 결과값이 1일 경우에는 촉진되는 것을 고려하게 됩니다.
+> 퍼셉트론의 결과값은 언제나 불리언 값이고, 만약 결과값이 1일 경우에는 촉진된 것으로 간주됩니다.
 
 The deactivated value of the perceptron is ‘−1’, and the threshold value is, in most cases, ‘0’.
 
