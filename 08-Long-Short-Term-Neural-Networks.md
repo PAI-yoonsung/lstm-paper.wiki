@@ -60,9 +60,52 @@ Clearly, we still need to handle the connections from other units to the unit u,
 
 > 분명히, 우리는 여전히 유닛 u로 향하는 다른 유닛들이 연결을 조절할 필요가 있지만, 이는 LSTM 네트워크의 다른 구성요소에서 처리할 것이다.
 
+### 8.2 Memory blocks
 
+In the absence of new inputs to the cell, we now know that the CEC’s backflow remains constant. 
+
+> 셀을 향하는 새로운 입력이 없을 때, 우리는 CEC의 역흐름이 지속적일 수 있다는 사실을 알았다.
+
+However, as part of a neural network, the CEC is not only
+connected to itself, but also to other units in the neural network. 
+
+> 그러나, 신경망의 일부로써, CEC 는 자기 자신과 연결될 뿐 아니라, 신경망 내의 다른 유닛들과도 연결된다.
+
+We need to take these additional weighted inputs and outputs into account. 
+
+> 이러한 추가적인 가중치가 적용된 입력과 출력을 고려해야 한다.
+
+Incoming connections to neuron u can have conflicting weight update signals, because the same weight is used for storing and ignoring inputs. 
+
+> 유닛 u 로 들어오는 연결들은 충돌하는 가중치 갱신 신호들을 가질 수 있는데, 이는 같은 가중치는 저장과 입력들을 무시하기 위해 사용되기 때문이다.
+
+For weighted output connections from neuron u, the same weights can be used to both retrieve u’s contents and prevent u’s output flow to other neurons in the network.
+
+> 유닛 u 로부터의 가중치가 적용된 출력 연결들에 대해서, 같은 가중치들은 u 의 내용을 복구하거나 y의 출력을 신경망 내 다른 뉴런들로 흐르게 할 때 사용될 수 있다. 
+
+To address the problem of conflicting weight updates, LSTM extends the CEC with input and output gates connected to the network input layer and to other memory cells. 
+
+> 충돌하는 가중치 갱신 문제를 다루기 위해, LSTM 은 네트워크 입력 레이어와 다른 메모리 셀들에 연결된 입력, 출력 게이트들로 CEC 를 연장한다.
+
+This results in a more complex LSTM unit, called a
+memory block; its standard architecture is shown in Figure 11.
+
+> 이 결과로 만들어지는 조금 더 복잡한 LSTM 유닛을 메모리 블록이라고 부른다; 이것의 일반적인 구조는 Figure 11 에 나와있다.
+
+The input gates, which are simple sigmoid threshold units with an activation function range of [0, 1], control the signals from the network to the memory cell by scaling them appropriately; when the gate is closed, activation is close to zero. 
+
+> 활성화 함수 범위 [0, 1] 을 갖는 간단한 시그모이드 임계 유닛인 입력 게이트는 신호를 네트워크에서 메모리셀로 가는 신호를 적절하게 스케일링해주는 것으로 컨트롤합니다; 게이트가 닫히면, 액티베이션은 0 에 근접하게 됩니다.
+
+Additionally, these can learn to protect the contents stored in u from
+disturbance by irrelevant signals. The activation of a CEC by the input gate is
+defined as the cell state. The output gates can learn how to control access to
+the memory cell contents, which protects other memory cells from disturbances
+originating from u. So we can see that the basic function of multiplicative gate
+units is to either allow or deny access to constant error flow through the CEC.
 
 ### dictionary
 discrete: 분리된, 구별된, 개별적인
 enforce: 강제하다, 억지로 시키다, 시행하다 
 constant error: 정오차(?)
+take ~into account: ~를 고려하다
+retrieve: 복구하다
