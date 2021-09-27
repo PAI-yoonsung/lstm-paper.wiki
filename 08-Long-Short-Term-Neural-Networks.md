@@ -97,11 +97,21 @@ The input gates, which are simple sigmoid threshold units with an activation fun
 > 활성화 함수 범위 [0, 1] 을 갖는 간단한 시그모이드 임계 유닛인 입력 게이트는 신호를 네트워크에서 메모리셀로 가는 신호를 적절하게 스케일링해주는 것으로 컨트롤합니다; 게이트가 닫히면, 액티베이션은 0 에 근접하게 됩니다.
 
 Additionally, these can learn to protect the contents stored in u from
-disturbance by irrelevant signals. The activation of a CEC by the input gate is
-defined as the cell state. The output gates can learn how to control access to
-the memory cell contents, which protects other memory cells from disturbances
-originating from u. So we can see that the basic function of multiplicative gate
-units is to either allow or deny access to constant error flow through the CEC.
+disturbance by irrelevant signals. 
+
+> 추가적으로, 이들은 u 에 저장된 내용들을 상관없는 신호의 방해로부터 지키는 것을 배울 수 있다. 
+
+The activation of a CEC by the input gate is defined as the cell state. 
+
+> 입력 게이드에 의한 CEC 의 활성화는 셀 상태에 의해 정의된다.
+
+The output gates can learn how to control access to the memory cell contents, which protects other memory cells from disturbances originating from u. 
+
+> 출력 게이트들 메모리 셀 내용을 향한 접근을 어떻게 컨트롤하는지 배울 수 있다. 이를 통해, u 로부터 시작되는 방해들로부터 다른 메모리셀들을 지킨다.
+
+So we can see that the basic function of multiplicative gate units is to either allow or deny access to constant error flow through the CEC.
+
+> 즉, 곱셉 게이트 유닛들의 기본 기능은 CEC 를 통해 상수 에러 흐름에 대한 접근을 허락하거나 거부하는 것이다.
 
 ### dictionary
 discrete: 분리된, 구별된, 개별적인
@@ -109,3 +119,5 @@ enforce: 강제하다, 억지로 시키다, 시행하다
 constant error: 정오차(?)
 take ~into account: ~를 고려하다
 retrieve: 복구하다
+disturbance: 방해
+irrelevant: 상관없는
