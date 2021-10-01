@@ -42,7 +42,7 @@ The activation y_in_m of the input gate in_m is computed as
 
 <img src = "https://imgur.com/GANvOaw.png">
 
-Figure 10: A standard LSTM memory block. The block contains (at least) one cell with a recurrent self-connection (CEC) and weight of ‘1’. The state of the cell is denoted as sc. Read and write access is regulated by the input gate, yin, and the output gate, yout. The internal cell state is calculated by multiplying the result of the squashed input, g, by the result of the input gate, yin, and then adding the state of the last time step, sc(t − 1). Finally, the cell output is calculated by multiplying the cell state, sc, by the activation of the output gate, yout.
+Figure 10: A standard LSTM memory block. The block contains (at least) one cell with a recurrent self-connection (CEC) and weight of ‘1’. The state of the cell is denoted as sc. Read and write access is regulated by the input gate, yin, and the output gate, yout. The internal cell state is calculated by multiplying the result of the squashed input, g, by the result of the input gate, yin, and then adding the state of the last time step, sc(t − 1). Finally, the cell output is calculated by multiplying the cell state, sc, by the activation of the output gate, y_out.
 
 > 그림 10: 일반적인 LSTM 메모리 블록. 블록은 순환 자기-연결 (CEC) 를 갖는 하나의 셀을 최소 하나를 갖고 있고, 가중치는 1이다. 셀의 상태는 s_c 라고 명시한다. 읽기와 쓰기 접근은 입력 게이트 y_in 과 출력 게이드 y_out 에 의해 규제된다. 내부 셀 상태는  곱하는 것으로 계산된다.
 
