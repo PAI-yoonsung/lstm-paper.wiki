@@ -45,19 +45,20 @@ Figures 5 and 6 show a standard feed-forward network in comparison with such an 
 
 > 그림 5, 6은 Elman 네트워크와 일반적인 순전파 네트워크의 비교를 보여준다.
 
-<img src = "https://imgur.com/ThHNQ3A.png">
+<img src = "https://imgur.com/ThHNQ3A.png">  
 
-<img src = "https://imgur.com/43dPUNM.png">
+<img src = "https://imgur.com/43dPUNM.png">  
+
 Figure 7: This figure shows a partially recurrent neural network with selffeedback in the hidden layer.
 
 > 이 그림은 히든 레이어 안에  부분 순환신경망을 보여줍니다.
 
 Jordan networks have a similar structure to Elman networks, but the context cells are instead fed by the output layer. 
-> Jordan 네트워크는 Elman 네트워크와 비슷한 구조를 갖지만, 문맥셀이 출력 레이어에 의해 응답을 받습니다.
+> Jordan 네트워크는 Elman 네트워크와 비슷한 구조를 갖지만, 문맥셀이 출력 레이어에 의해 응답을 받습니다.  
 
 A partial recurrent neural network with a fully connected recurrent hidden layer is shown in Figure 7. 
 
-> 완전 연결 순환 히든 레이어가 있는 순환 신경망은 Figure 7에 나와있습니다.
+> 완전 연결 순환 히든 레이어가 있는 부분 순환 신경망은 Figure 7에 나와있습니다.  
 
 Figure 8 shows a fully connected RNN.
 
