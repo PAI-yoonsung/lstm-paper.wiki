@@ -44,7 +44,14 @@ The activation y_in_m of the input gate in_m is computed as
 
 Figure 10: A standard LSTM memory block. The block contains (at least) one cell with a recurrent self-connection (CEC) and weight of ‘1’. The state of the cell is denoted as sc. Read and write access is regulated by the input gate, yin, and the output gate, yout. The internal cell state is calculated by multiplying the result of the squashed input, g, by the result of the input gate, yin, and then adding the state of the last time step, sc(t − 1). Finally, the cell output is calculated by multiplying the cell state, sc, by the activation of the output gate, y_out.
 
-> 그림 10: 일반적인 LSTM 메모리 블록. 블록은 순환 자기-연결 (CEC) 를 갖는 하나의 셀을 최소 하나를 갖고 있고, 가중치는 1이다. 셀의 상태는 s_c 라고 명시한다. 읽기와 쓰기 접근은 입력 게이트 y_in 과 출력 게이드 y_out 에 의해 규제된다. 내부 셀 상태는  곱하는 것으로 계산된다.
+> 그림 10: 일반적인 LSTM 메모리 블록. 블록은 순환-자기연결 (CEC) 과 가중치 1 을 갖는 (최소) 하나의 셀을포함한다. 셀의 상태는 s_c 로 표기한다. Read, Write 접근은 입력 게이트 y_in 와 출력 게이트 y_out 에 의해 통제된다. 내부 셀 상태는 입력게이트 y_in 의 결과로 인해 짓눌린(?) 입력인 g 를 곱해주는 것과 지난 타임스탭의 상태 s_c(t-1) 을 더해주는 것으로 계산된다. 마지막으로, 셀의 출력은 출력 게이트 y_out 의 활성화에 의해 셀 상태 s_c 를 곱해주는 것으로 계산된다.
+
+<img src="https://imgur.com/ivrMy9M.jpg">
+
+> 그림 11: 일반적인 LSTM 메모리 블록. 블록은 순환-자기연결 (CEC) 과 가중치 1 을 갖는 (최소) 하나의 셀을포함한다. 셀의 상태는 s_c 로 표기한다. Read, Write 접근은 입력 게이트 y_in 와 출력 게이트 y_out 에 의해 통제된다. 내부 셀 상태는 입력게이트 y_in 의 결과로 인해 짓눌린(?) 입력인 g(x) 를 곱해주는 것과 현재 타임스탭의 상태 s_m_c(t) 를 다음 s_m_c(t+1) 에 더해주는 것으로 계산된다. 마지막으로, 셀의 출력은 출력 게이트의 활성화에 의해 셀 상태를 곱해주는 것으로 계산된다.
+
+<img src="https://imgur.com/GpGHUPY.jpg">
+
 
 
 ### dictionary
