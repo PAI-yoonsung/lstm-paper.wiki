@@ -12,4 +12,4 @@ This paper will **shed more light** into understanding how LSTM-RNNs evolved and
 
 We significantly improved documentation and fixed a number of errors and inconsistencies that accumulated in previous publications. To support understanding we as well revised and unified the notation used.
 
-> 우리는 우리한테도 내용이 쉽게 이해될 수 있도록 하기 위하여 개정과 사용한 표기법들을 통일하는 것으로 문서를 크게 개선시켰고 이전에 발표했던 내용에서 볼 수 있었던 몇몇 오류와 모순점들을 수정하였습니다. 
+> 우리는 우리한테도 내용이 쉽게 이해될 수 있도록 하기 위하여 개정과 사용한 표기법들을 통일하는 것으로 문서를 크게 개선시켰고 이전에 발표물들에서 볼 수 있었던 몇몇 오류와 모순점들을 수정하였습니다. 
