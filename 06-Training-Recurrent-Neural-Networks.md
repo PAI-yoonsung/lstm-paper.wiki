@@ -8,7 +8,7 @@ The main difference between BPTT and RTRL is the way the weight changes are calc
 
 The original formulation of LSTM-RNNs used a combination of BPTT and RTRL. 
 
-> LSTM-RNNs 의 초창기 계산식은 BPTT 와 RTRL 의 조합을 사용한ㅎ다.
+> LSTM-RNNs 의 초창기 계산식은 BPTT 와 RTRL 의 조합을 사용한다.
 
 Therefore we cover both learning algorithms in short.
 
